@@ -1,10 +1,20 @@
-## 主要项目 ##
+# After Effecct SDK
 
-- [网页版](http://conanxincv.sinaapp.com/)和[手机版](http://conanxincv.sinaapp.com/mobile/cv.htm)个人简历
-- [《工程设计学 学习与实践手册》](工程设计学 学习与实践手册) 笔记
-- [《CAD/CAM技术基础》] (http://conanxincv.sinaapp.com/project2/)笔记
-- [OpenGL Use in Ubuntu](http://conanxincv.sinaapp.com/project3/) 笔记
-- [Human Computer Interaction](http://conanxincv.sinaapp.com/project4/) 课程笔记
-- [《现代机械设计方法》](http://conanxincv.sinaapp.com/project5/) 笔记
-- [《CAD/CAM技术》](http://conanxincv.sinaapp.com/project7/)笔记
-- [《设计方法学》](http://conanxincv.sinaapp.com/project8/)笔记
+<br>
+
+![欢迎使用After Effects SDK！](https://avatars1.githubusercontent.com/u/14124918?v=3&s=460 "欢迎阅读After Effects SDK")  
+
+### 欢迎阅读 After Effects SDK!
+—— ** 此文档是基于After Effects SDK CS4 版本上进行翻译所得，另外，也结合了本人在AE 插件开发学习中的一些理解，致力于让更多的人入坑学习这个技能点！**  
+
+[ 如果想了解更多与我相关的开源项目，请[点我](https://github.com/YaoXuanZhi) ]
+
+```c++
+//插入了C++代码
+#include <windows.h>
+using namespace std;
+viod main()
+{
+   cout<<"Hello World!!!"<<endl;
+}
+```
