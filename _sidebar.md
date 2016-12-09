@@ -1,7 +1,8 @@
-﻿
-#### [首页](?file=首页 "返回首页")
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
 
-
-##### After Effects SDK
-- [第一章](https://github.com/YaoXuanZhi/YXZPlug-ins-for-AE/wiki/001-第一章：介绍/_sidebar)
-- [第二章](https://github.com/YaoXuanZhi/YXZPlug-ins-for-AE/wiki/002-第二章：特效插件/_sidebar)
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
