@@ -1,9 +1,9 @@
 
 #### [首页](?file=首页 "返回首页")
-1. hjgjhgjhg
-1. ygyjgjgg
-  1. bkhkjh
-    1. jhgjgjgghiu
+- hjgjhgjhg
+  - ygyjgjgg
+    - bkhkjh
+      - jhgjgjgghiu
 ##### 学习amWiki
 - [amWiki轻文库简介](?file=001-学习amWiki/01-amWiki轻文库简介 "amWiki轻文库简介")
 - [amWiki功能导图](?file=001-学习amWiki/02-amWiki功能导图 "amWiki功能导图")
