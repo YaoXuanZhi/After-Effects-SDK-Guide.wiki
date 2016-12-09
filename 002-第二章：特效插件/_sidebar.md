@@ -2,29 +2,7 @@
 #### [首页](?file=首页 "返回首页")
 
 
-##### 第一章：介绍
-- [何为插件内置](https://github.com/YaoXuanZhi/YXZPlug-ins-for-AE/wiki/001-%E4%BD%95%E4%B8%BA%E6%8F%92%E4%BB%B6)
-- [何为插件](?file=003-第一章：介绍/001-何为插件 "何为插件")
-- [何为插件信息Test](https://github.com/YaoXuanZhi/YXZPlug-ins-for-AE/wiki/001-%E4%BD%95%E4%B8%BA%E6%8F%92%E4%BB%B6)
-- [AE插件和AE脚本的区别](https://github.com/YaoXuanZhi/YXZPlug-ins-for-AE/wiki/002-AE%E6%8F%92%E4%BB%B6%E5%92%8CAE%E8%84%9A%E6%9C%AC%E7%9A%84%E5%8C%BA%E5%88%AB)
-- [在AE中有哪些地方可以找到插件呢](?file=003-第一章：介绍/003-在AE中有哪些地方可以找到插件呢 "在AE中有哪些地方可以找到插件呢")
-- [怎样让AE和插件交互起来](?file=003-第一章：介绍/004-怎样让AE和插件交互起来 "怎样让AE和插件交互起来")
-- [其它集成的可能性](?file=003-第一章：介绍/005-其它集成的可能性 "其它集成的可能性")
-- [为什么要开发AE插件呢](?file=003-第一章：介绍/006-为什么要开发AE插件呢 "为什么要开发AE插件呢")
-- [开发环境](?file=003-第一章：介绍/007-开发环境 "开发环境")
-- [样例工程](?file=003-第一章：介绍/008-样例工程 "样例工程")
-- [怎样开始创建插件呢](?file=003-第一章：介绍/009-怎样开始创建插件呢 "怎样开始创建插件呢")
-- [调试插件](?file=003-第一章：介绍/010-调试插件 "调试插件")
-- [插件安装在哪里呢](?file=003-第一章：介绍/011-插件安装在哪里呢 "插件安装在哪里呢")
-- [兼容那些版本呢](?file=003-第一章：介绍/012-兼容那些版本呢 "兼容那些版本呢")
-- [第三方插件的主程序](?file=003-第一章：介绍/013-第三方插件的主程序 "第三方插件的主程序")
-- [PiPL资源](?file=003-第一章：介绍/014-PiPL资源 "PiPL资源")
-- [异常](?file=003-第一章：介绍/015-异常 "异常")
-- [本地化](?file=003-第一章：介绍/016-本地化 "本地化")
-- [下一步](?file=003-第一章：介绍/017-下一步 "下一步")
-
-
-
+##### 第二章内容
 <nav class="menubar" id="menuBar"><h4 id="-file-"><svg><use xlink:href="#icon:navHome"></use></svg><a href="http://192.168.106.1:5171/wiki2940800/index.html?file=%E9%A6%96%E9%A1%B5" title="返回首页">首页</a></h4>
 <h5 id="windows_sdk" class=""><svg><use xlink:href="#icon:navArrow"></use></svg>Windows_SDK</h5>
 <ul style="display: none;">
@@ -51,4 +29,3 @@
 <li><a href="http://192.168.106.1:5171/wiki2940800/index.html?file=003-%E7%9F%A5%E8%AF%86%E7%A2%8E%E7%89%87/01-%E6%8E%A5%E5%8F%A3%E5%B0%81%E8%A3%85%E5%B8%B8%E8%A7%81%E7%96%91%E9%97%AE" title="接口封装常见疑问">接口封装常见疑问</a></li>
 </ul>
 </nav>
-
