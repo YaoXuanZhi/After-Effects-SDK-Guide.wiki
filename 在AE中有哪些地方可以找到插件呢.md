@@ -18,6 +18,7 @@ AEGPs can add items to any After Effects menu, and are indistinguishable from Af
 
 <br>
 &#160;&#160;&#160;&#160;&#160;&#160;
+[JSSDK使用步骤](#id_PiPL "JSSDK使用步骤")
 对于 `Effects plug-ins` 而言，它可以在 `Effect menu` 和 `Effect panel` 中的 `effect category` 的位置上出现。至于此插件究竟位于哪个 `effect category` 内，这个是由插件的<a href="#id_PiPL" style="font-weight:bold">PiPL资源</a>指定的。只有它们被应用的时候，才会在 `特效控制面板[Effect Controls panel(ECP)]` 中出现相应的 `参数控件[parameter controls]`（如滑块、弹出菜单、下拉列表等控件）。
 <a href="#id_effect" style="font-weight:bold">想看图，点我吧</a>
 
@@ -52,10 +53,11 @@ AEGPs can add items to any After Effects menu, and are indistinguishable from Af
 <img src="assets/001/003-d9a551ce.gif" width = "800" alt="Effects plug-ins" />
 </div>
 
-<spin id="id_PiPL" style="font-weight:bold" align=center>PiPL资源</spin>
+### id_PiPL
 <div  align="center">
 <img src="assets/001/003-a9296eee.png" width = "800" alt="Effects plug-ins"/>
 </div>
+
 ***
 >引用：
 上面有一张图片里有一个AE工程，它就是百舌谷大大的harica啦，我的渣渣工程就不出来献丑啦(～￣▽￣)～
