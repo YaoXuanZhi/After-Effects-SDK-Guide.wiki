@@ -36,23 +36,23 @@ AEGPs can add items to any After Effects menu, and are indistinguishable from Af
 ***
 ### *没图你说个JB[no pictue no talk]：*
 <!--<a name="id_effect"></a>-->
-<a id="id_effect" style="font-weight:bold" align=left>特效插件[Effect Plug-ins]</a>
+<p style="font-weight:bold" align=left><a id="id_effect"></a>特效插件[Effect Plug-ins]</p>
 <div  align="center">
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/003-4bde5951.png" width = "800" alt="Effects plug-ins" />
 </div>
 
-<a id="id_aeio" style="font-weight:bold" align=left>AEIO插件[AEIO Plug-ins]</a>
+<p style="font-weight:bold" align=left><a id="id_aeio"></a>AEIO插件[AEIO Plug-ins]</p>
 <div  align="center">
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/003-70bd825e.png" width = "800" alt="AEIOs and Photoshop Format plug-ins" />
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/003-88d51a53.png" width = "800" alt="AEIOs and Photoshop Format plug-ins" />
 </div>
 
-<a id="id_Artisans" style="font-weight:bold" align=left>Artisans插件[Artisans Plug-ins]</a>
+<p style="font-weight:bold" align=left><a id="id_Artisans"></a>Artisans插件[Artisans Plug-ins]</p>
 <div  align="center">
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/003-d9a551ce.gif" width = "800" alt="Effects plug-ins" />
 </div>
 
-<a id="id_PiPL" style="font-weight:bold" align=left>PiPL资源</a>
+<p style="font-weight:bold" align=left><a id="id_PiPL"></a>PiPL资源</p>
 <div  align="center">
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/003-a9296eee.png" width = "800" alt="Effects plug-ins"/>
 </div>
