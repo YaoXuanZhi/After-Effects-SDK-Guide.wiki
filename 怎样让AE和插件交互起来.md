@@ -22,7 +22,6 @@ AEGP类型插件有它们自己的入口函数，此函数会在AE主程序启�
 ### *没图你说个JB[no pictue no talk]：*
 
 ### 微信支付
-
 <div  align="center">    
 <img src="/YaoXuanZhi/After-Effects-SDK-Guide/wiki/images/001/004-48da4c34.jpg" width = "700" alt="特效插件和AE数据交互" align=center />
 </div>
