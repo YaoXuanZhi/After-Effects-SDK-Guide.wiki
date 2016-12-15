@@ -20,6 +20,7 @@ AEGP类型插件有它们自己的入口函数，此函数会在AE主程序启�
 
 ***
 ### *没图你说个JB[no pictue no talk]：*
+
 <p style="font-weight:bold" text-align=left><a id="id_interface"></a>特效插件[effect plug-ins]的的数据流程</p>
 
 <div  align="center">    
